@@ -1,0 +1,16 @@
+../Core/Src/main.c:120:5:Read_ADC	2
+../Core/Src/main.c:131:9:Get_Battery_Percent_From_ADC	4
+../Core/Src/main.c:150:6:LCD_Print_Battery	1
+../Core/Src/main.c:170:5:main	3
+../Core/Src/main.c:270:6:SystemClock_Config	4
+../Core/Src/main.c:317:13:MX_ADC1_Init	3
+../Core/Src/main.c:364:13:MX_I2C1_Init	2
+../Core/Src/main.c:398:13:MX_TIM1_Init	7
+../Core/Src/main.c:473:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:506:13:MX_GPIO_Init	1
+../Core/Src/main.c:541:6:Task_Sensor	5
+../Core/Src/main.c:589:6:Task_Battery_LCD	4
+../Core/Src/main.c:618:6:Task_FireAlarm	3
+../Core/Src/main.c:639:6:Task_ESP_Comm	6
+../Core/Src/main.c:694:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:712:6:Error_Handler	1
